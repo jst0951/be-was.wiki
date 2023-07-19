@@ -5,3 +5,5 @@
 ### 2. [Java Thread 버전별 차이점](https://github.com/jst0951/be-was/wiki/Java-Thread-%EB%B2%84%EC%A0%84%EB%B3%84-%EC%B0%A8%EC%9D%B4%EC%A0%90)
 
 ### 3. [Concurrent 관련 정리](https://github.com/jst0951/be-was/wiki/Concurrent-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%A6%AC)
+
+### 4. [리눅스에서의 소켓 통신과 time_wait](https://github.com/jst0951/be-was/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4%EC%97%90%EC%84%9C%EC%9D%98-%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0%EA%B3%BC-time_wait)
